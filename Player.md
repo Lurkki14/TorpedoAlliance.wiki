@@ -1,0 +1,6 @@
+# Crap player
+Controller and keyboard detection
+Player count detection (up to 4 players)
+Player count is sent by signals. Main menu can then display player count and in the game we can have splitscreen appear based on the player count.
+Player input comes from signal(s). Used by menus and vehicle.
+
